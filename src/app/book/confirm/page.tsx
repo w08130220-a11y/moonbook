@@ -140,10 +140,10 @@ function BookConfirmContent() {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-xs text-zinc-500">銀行</p>
-                <p className="text-sm font-medium text-zinc-900">國泰世華銀行（013）</p>
+                <p className="text-sm font-medium text-zinc-900">中國信託銀行（822）</p>
               </div>
               <button
-                onClick={() => handleCopy("013", "銀行代碼")}
+                onClick={() => handleCopy("822", "銀行代碼")}
                 className="text-xs text-blue-600 hover:text-blue-700 px-2 py-1 rounded border border-blue-200 hover:bg-blue-50"
               >
                 {copied === "銀行代碼" ? "✓ 已複製" : "複製"}
@@ -152,10 +152,10 @@ function BookConfirmContent() {
             <div className="flex items-center justify-between">
               <div>
                 <p className="text-xs text-zinc-500">帳號</p>
-                <p className="text-base font-bold text-zinc-900 tracking-wider">131-506-066-112</p>
+                <p className="text-base font-bold text-zinc-900 tracking-wider">299-540-960-864</p>
               </div>
               <button
-                onClick={() => handleCopy("131506066112", "帳號")}
+                onClick={() => handleCopy("299540960864", "帳號")}
                 className="text-xs text-blue-600 hover:text-blue-700 px-2 py-1 rounded border border-blue-200 hover:bg-blue-50"
               >
                 {copied === "帳號" ? "✓ 已複製" : "複製"}

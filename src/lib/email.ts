@@ -83,8 +83,8 @@ function buildConfirmationEmail(data: BookingEmailData) {
       <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:16px;margin-bottom:24px;">
         <p style="color:#92400e;font-size:14px;margin:0;font-weight:600;margin-bottom:12px;">匯款資訊</p>
         <table style="width:100%;border-collapse:collapse;">
-          <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">銀行</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">國泰世華銀行 013</td></tr>
-          <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">帳號</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">131-506-066-112</td></tr>
+          <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">銀行</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">中國信託銀行 822</td></tr>
+          <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">帳號</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">299-540-960-864</td></tr>
           <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">金額</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">${priceStr}</td></tr>
         </table>
         <p style="color:#92400e;font-size:12px;margin:12px 0 0;line-height:1.6;">
@@ -125,9 +125,12 @@ function buildConfirmationEmail(data: BookingEmailData) {
       <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:16px;margin-bottom:24px;">
         <p style="color:#92400e;font-size:13px;margin:0;font-weight:600;margin-bottom:8px;">注意事項</p>
         <ul style="color:#92400e;font-size:13px;margin:0;padding-left:18px;line-height:1.8;">
-          <li>請於預約時段前 10 分鐘抵達現場</li>
-          <li>如需取消或更改預約，請於 <strong>24 小時前</strong>提前通知我們</li>
-          <li>未提前通知而缺席者，可能影響後續預約權益</li>
+          <li>攝影棚地址為桃園市桃園區，確認租借後會提供詳細地址（請私訊 IG 給予）</li>
+          <li>可於預約時段前 10 分鐘抵達現場</li>
+          <li>時段後若有其他人預約，則不可超時</li>
+          <li>如遇空場想延長租借，超時 15 分鐘以半小時收費</li>
+          <li>如需取消或更改預約，請於<strong>三天前</strong>告知</li>
+          <li>如當天取消則時段仍然為您保留使用權，不退款</li>
         </ul>
       </div>
 
