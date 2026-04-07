@@ -1,7 +1,7 @@
 const RESEND_API_KEY = process.env.RESEND_API_KEY || "";
-const STUDIO_NAME = (process.env.STUDIO_NAME || "Bubu Studio").replace(/[\r\n]/g, "").trim();
+const STUDIO_NAME = (process.env.STUDIO_NAME || "MoonStudio").replace(/[\r\n]/g, "").trim();
 const STUDIO_EMAIL = (process.env.STUDIO_EMAIL || "onboarding@resend.dev").replace(/[\r\n]/g, "").trim();
-const ADMIN_NOTIFICATION_EMAIL = "yangiofficial3@gmail.com";
+const ADMIN_NOTIFICATION_EMAIL = "moonstudio.acc@gmail.com";
 
 async function sendEmail(to: string, subject: string, html: string) {
   const res = await fetch("https://api.resend.com/emails", {
@@ -88,7 +88,7 @@ function buildConfirmationEmail(data: BookingEmailData) {
           <tr><td style="padding:4px 0;color:#92400e;font-size:13px;">金額</td><td style="padding:4px 0;color:#92400e;font-size:13px;font-weight:600;">${priceStr}</td></tr>
         </table>
         <p style="color:#92400e;font-size:12px;margin:12px 0 0;line-height:1.6;">
-          如有任何問題請來信: bubu2026studio@gmail.com
+          如有任何問題請來信: moonstudio.acc@gmail.com
         </p>
       </div>` : "";
 

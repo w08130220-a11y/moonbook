@@ -56,7 +56,8 @@
       "Bash(npx dotenv:*)",
       "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07-pooler.c-6.us-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require\" npx prisma migrate deploy)",
       "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" npx prisma migrate deploy)",
-      "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" ADMIN_USERNAME=\"admin\" ADMIN_PASSWORD=\"admin123\" npx tsx prisma/seed.ts)"
+      "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" ADMIN_USERNAME=\"admin\" ADMIN_PASSWORD=\"admin123\" npx tsx prisma/seed.ts)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''''framework:'''', d.get\\(''''framework''''\\)\\); print\\(''''routes count:'''', len\\(d.get\\(''''routes'''',[]\\)\\) if d.get\\(''''routes''''\\) else 0\\); print\\(''''build.env:'''', d.get\\(''''build'''',{}\\).get\\(''''env'''',{}\\)\\); print\\(''''outputDirectory:'''', d.get\\(''''outputDirectory'''',''''''''\\)\\)\")"
     ]
   }
 }
