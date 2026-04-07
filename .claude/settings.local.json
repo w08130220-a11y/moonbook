@@ -51,7 +51,12 @@
       "Bash(xcopy \"C:\\\\Users\\\\combo\\\\photcheck\" \"C:\\\\Users\\\\combo\\\\moonstudio\" /E /I /H /Q)",
       "Bash(xcopy C:Userscombophotcheck C:Userscombomoonstudio /E /I /H /Q /Y)",
       "Bash(wc -l /c/Users/combo/mooncheck/src/**/*.ts /c/Users/combo/mooncheck/src/**/*.tsx)",
-      "Bash(git init:*)"
+      "Bash(git init:*)",
+      "Bash(vercel --version)",
+      "Bash(npx dotenv:*)",
+      "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07-pooler.c-6.us-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require\" npx prisma migrate deploy)",
+      "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" npx prisma migrate deploy)",
+      "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" ADMIN_USERNAME=\"admin\" ADMIN_PASSWORD=\"admin123\" npx tsx prisma/seed.ts)"
     ]
   }
 }
