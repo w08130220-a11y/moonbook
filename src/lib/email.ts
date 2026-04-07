@@ -1,6 +1,6 @@
 const RESEND_API_KEY = process.env.RESEND_API_KEY || "";
 const STUDIO_NAME = (process.env.STUDIO_NAME || "MoonStudio").replace(/[\r\n]/g, "").trim();
-const STUDIO_EMAIL = (process.env.STUDIO_EMAIL || "onboarding@resend.dev").replace(/[\r\n]/g, "").trim();
+const STUDIO_EMAIL = (process.env.STUDIO_EMAIL || "booking@moonstudio.tw").replace(/[\r\n]/g, "").trim();
 const ADMIN_NOTIFICATION_EMAIL = "moonstudio.acc@gmail.com";
 
 async function sendEmail(to: string, subject: string, html: string) {
