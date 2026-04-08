@@ -57,7 +57,9 @@
       "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07-pooler.c-6.us-east-1.aws.neon.tech/neondb?channel_binding=require&sslmode=require\" npx prisma migrate deploy)",
       "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" npx prisma migrate deploy)",
       "Bash(DATABASE_URL=\"postgresql://neondb_owner:npg_1EhOjsH5ILTu@ep-floral-lab-anwzjn07.c-6.us-east-1.aws.neon.tech/neondb?sslmode=require\" ADMIN_USERNAME=\"admin\" ADMIN_PASSWORD=\"admin123\" npx tsx prisma/seed.ts)",
-      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''''framework:'''', d.get\\(''''framework''''\\)\\); print\\(''''routes count:'''', len\\(d.get\\(''''routes'''',[]\\)\\) if d.get\\(''''routes''''\\) else 0\\); print\\(''''build.env:'''', d.get\\(''''build'''',{}\\).get\\(''''env'''',{}\\)\\); print\\(''''outputDirectory:'''', d.get\\(''''outputDirectory'''',''''''''\\)\\)\")"
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''''framework:'''', d.get\\(''''framework''''\\)\\); print\\(''''routes count:'''', len\\(d.get\\(''''routes'''',[]\\)\\) if d.get\\(''''routes''''\\) else 0\\); print\\(''''build.env:'''', d.get\\(''''build'''',{}\\).get\\(''''env'''',{}\\)\\); print\\(''''outputDirectory:'''', d.get\\(''''outputDirectory'''',''''''''\\)\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://booking.moonstudio.tw/api/slots?date=2026-04-10)",
+      "Bash(curl -s -X POST https://api.resend.com/emails -H \"Authorization: Bearer re_i9t94qmK_8yXath7NzdHitvYa8uAhPob7\" -H \"Content-Type: application/json\" -d '{\"\"from\"\":\"\"MoonStudio <booking@moonstudio.tw>\"\",\"\"to\"\":[\"\"combo813926@gmail.com\"\"],\"\"subject\"\":\"\"測試 - MoonStudio\"\",\"\"html\"\":\"\"<p>這是測試信件</p>\"\"}')"
     ]
   }
 }

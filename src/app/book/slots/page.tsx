@@ -121,7 +121,7 @@ function BookSlotsContent() {
           <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${
             shootType === "dynamic" ? "bg-purple-100 text-purple-700" : "bg-blue-100 text-blue-700"
           }`}>
-            {shootType === "dynamic" ? "動態拍攝" : "平面拍攝"} NT${pricePerHour.toLocaleString()}/hr
+            {shootType === "dynamic" ? "美甲美容租借" : "攝影棚租借"} NT${pricePerHour.toLocaleString()}/hr
           </span>
         </div>
         <p className="text-sm text-zinc-500">{formatDate(date)}</p>

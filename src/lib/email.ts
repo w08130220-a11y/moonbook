@@ -69,7 +69,7 @@ export async function sendBookingConfirmation(data: BookingEmailData) {
 }
 
 function buildConfirmationEmail(data: BookingEmailData) {
-  const shootLabel = data.shootType === "dynamic" ? "動態拍攝" : "平面拍攝";
+  const shootLabel = data.shootType === "dynamic" ? "美甲美容租借" : "攝影棚租借";
   const priceStr = `NT$ ${String(data.totalPrice)}`;
   const bookingRef = data.bookingId.slice(0, 8).toUpperCase();
   const year = new Date().getFullYear();
@@ -148,7 +148,7 @@ function buildConfirmationEmail(data: BookingEmailData) {
 }
 
 function buildAdminNotificationEmail(data: BookingEmailData) {
-  const shootLabel = data.shootType === "dynamic" ? "🎬 動態拍攝" : "📷 平面拍攝";
+  const shootLabel = data.shootType === "dynamic" ? "💅 美甲美容租借" : "📷 攝影棚租借";
   return `
 <!DOCTYPE html>
 <html>

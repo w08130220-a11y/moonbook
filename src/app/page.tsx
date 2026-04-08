@@ -62,8 +62,8 @@ export default function HomePage() {
 
         {/* Step 1: Shoot Type Selection */}
         <div className="bg-white rounded-xl border border-zinc-200 p-6 shadow-sm mb-6">
-          <h2 className="text-lg font-semibold text-zinc-900 mb-1">選擇拍攝類型</h2>
-          <p className="text-sm text-zinc-500 mb-5">請先選擇您需要的拍攝方式</p>
+          <h2 className="text-lg font-semibold text-zinc-900 mb-1">選擇服務類型</h2>
+          <p className="text-sm text-zinc-500 mb-5">請先選擇您需要的服務項目</p>
 
           <div className="grid grid-cols-2 gap-4">
             <button
@@ -76,9 +76,9 @@ export default function HomePage() {
             >
               <span className="text-3xl mb-3">📷</span>
               <span className={`text-base font-semibold ${shootType === "static" ? "text-blue-700" : "text-zinc-900"}`}>
-                平面拍攝
+                攝影棚租借
               </span>
-              <span className="text-xs text-zinc-400 mt-1">手機皆算平面</span>
+              <span className="text-xs text-zinc-400 mt-1">攝影棚場地租借</span>
               <span className={`text-xl font-bold mt-2 ${shootType === "static" ? "text-blue-600" : "text-zinc-700"}`}>
                 NT$ {prices.static.toLocaleString()}
               </span>
@@ -100,11 +100,11 @@ export default function HomePage() {
                   : "border-zinc-200 bg-white hover:border-zinc-300"
               }`}
             >
-              <span className="text-3xl mb-3">🎬</span>
+              <span className="text-3xl mb-3">💅</span>
               <span className={`text-base font-semibold ${shootType === "dynamic" ? "text-blue-700" : "text-zinc-900"}`}>
-                動態拍攝
+                美甲美容租借
               </span>
-              <span className="text-xs text-zinc-400 mt-1">五人以上劇組</span>
+              <span className="text-xs text-zinc-400 mt-1">美甲美容場地租借</span>
               <span className={`text-xl font-bold mt-2 ${shootType === "dynamic" ? "text-blue-600" : "text-zinc-700"}`}>
                 NT$ {prices.dynamic.toLocaleString()}
               </span>

@@ -63,7 +63,7 @@ export default function AdminSettingsPage() {
         <div className="space-y-5">
           <div>
             <label className="block text-sm font-medium text-zinc-700 mb-1.5">
-              📷 平面拍攝（NT$ / 小時）
+              📷 攝影棚租借（NT$ / 小時）
             </label>
             <div className="flex items-center gap-3">
               <span className="text-sm text-zinc-500">$</span>
@@ -80,7 +80,7 @@ export default function AdminSettingsPage() {
 
           <div>
             <label className="block text-sm font-medium text-zinc-700 mb-1.5">
-              🎬 動態拍攝（NT$ / 小時）
+              💅 美甲美容租借（NT$ / 小時）
             </label>
             <div className="flex items-center gap-3">
               <span className="text-sm text-zinc-500">$</span>
@@ -97,7 +97,7 @@ export default function AdminSettingsPage() {
         </div>
 
         <p className="text-xs text-zinc-400 mt-4">
-          預約時系統會自動根據拍攝類型和時數計算總金額
+          預約時系統會自動根據服務類型和時數計算總金額
         </p>
 
         <div className="flex items-center gap-3 mt-5">
