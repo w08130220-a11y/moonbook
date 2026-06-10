@@ -74,6 +74,61 @@ model Booking {
   @@index([paymentStatus])
 }
 
+// ===== Moonship (PaaS competitor prototype) =====
+
+model MsUser {
+  id           String      @id @default(cuid())
+  email        String      @unique
+  passwordHash String
+  name         String
+  plan         String      @default("free") // free, developer, team
+  createdAt    DateTime    @default(now())
+  updatedAt    DateTime    @updatedAt
+  projects     MsProject[]
+}
+
+model MsProject {
+  id        String      @id @default(cuid())
+  name      String
+  region    String      @default("tpe") // tpe, nrt, sin, sjc
+  budgetCap Float       @default(40)    // USD/月,到頂自動暫停
+  ownerId   String
+  owner     MsUser      @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+  services  MsService[]
+  createdAt DateTime    @default(now())
+  updatedAt DateTime    @updatedAt
+
+  @@index([ownerId])
+}
+
+model MsService {
+  id          String         @id @default(cuid())
+  name        String
+  type        String         // next, go, postgres, redis, ...
+  status      String         @default("stopped") // running, building, stopped
+  costPerHour Float
+  accruedCost Float          @default(0) // 已停止區間的累計花費
+  startedAt   DateTime?      // 本次運行起點;停止時折入 accruedCost
+  projectId   String
+  project     MsProject      @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  deployments MsDeployment[]
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+
+  @@index([projectId])
+}
+
+model MsDeployment {
+  id        String    @id @default(cuid())
+  status    String    @default("building") // building, success, failed
+  log       String    @default("")
+  serviceId String
+  service   MsService @relation(fields: [serviceId], references: [id], onDelete: Cascade)
+  createdAt DateTime  @default(now())
+
+  @@index([serviceId])
+}
+
 model StudioSettings {
   id                   String   @id @default("default")
   pricePerHourStatic   Int      @default(1500) // 平面拍攝每小時

@@ -53,13 +53,36 @@ Zeabur 是一個以「一鍵部署、無痛擴展」為賣點的 PaaS 平台,支
 | 被迫遷移、政策變動 | **12 個月價格與架構凍結保證**,任何下線政策提前 6 個月公告 |
 | Vendor lock-in / 存續風險 | **一鍵 Eject**:隨時匯出 Docker Compose + Terraform,核心開源可自架 |
 
-## 原型範圍(本 repo)
+## 產品範圍(本 repo)
 
-純前端原型,位於 `/moonship` 路由命名空間,不影響既有的 MoonStudio 預約系統:
+全端實作,位於 `/moonship` 路由命名空間,不影響既有的 MoonStudio 預約系統:
 
 - `/moonship` — 產品落地頁(痛點對照、特色)
 - `/moonship/pricing` — 定價頁 + 互動成本計算器
-- `/moonship/dashboard` — 儀表板原型(服務列表、即時成本錶、預算上限、部署日誌)
+- `/moonship/login` — 註冊/登入(bcrypt + JWT cookie,與預約系統的 admin session 分離)
+- `/moonship/dashboard` — 儀表板:專案/服務 CRUD、模板一鍵建立、部署(建置→上線狀態機
+  與日誌)、伺服器端計算的即時成本錶、**預算上限觸頂自動停機**(`enforceBudgetCap`)
+
+資料模型(Prisma):`MsUser` → `MsProject` → `MsService` → `MsDeployment`,
+migration 在 `prisma/migrations/20260610202018_moonship/`。
+
+計費邏輯:服務的花費 = 已結算 `accruedCost` + 運行中時段(`startedAt` 至今 × `costPerHour`),
+完全由伺服器端計算;專案花費 ≥ `budgetCap` 時自動停止所有服務並結算,絕不超收。
+尚未實作的部分:真實容器編排/建置管線(目前部署為模擬狀態機)、金流、Eject 匯出檔產生。
+
+### 本機開發
+
+```bash
+# .env
+DATABASE_URL="postgresql://user:pass@localhost:5432/moonbook"  # localhost 會自動改用 pg driver(非 Neon)
+JWT_SECRET="..."
+
+npm install
+npx prisma migrate deploy
+npm run dev   # 開 http://localhost:3000/moonship
+```
+
+部署到正式環境(Neon)前,記得對正式資料庫跑 `npx prisma migrate deploy`。
 
 ## 資料來源
 
